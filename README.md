@@ -39,6 +39,17 @@ The frontend communicates with the Task Management REST API and uses real API da
 - Responsive Design
 - Mobile and Desktop Support
 
+## Screenshots
+
+### Login Page
+![Login Page](login.png)
+
+### Register Page
+![Register Page](Register.png)
+
+### Task Management Page
+![Task Management Page](Task.png)
+
 ## API Configuration
 
 The frontend connects to the Task Management REST API running on the local backend server.
